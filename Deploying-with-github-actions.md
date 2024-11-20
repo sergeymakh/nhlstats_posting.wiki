@@ -2,11 +2,11 @@
 
 1. Нужно сформировать пару "приватный ключ" и "публичный ключ".  
 Для этого на машине, на которой пишу код под пользователем, под которым пишу код, выполняю команду:  
-`ssh-keygen -t ed25519 -C "sergey.makhrov@mail.ru" `
+`ssh-keygen -t ed25519 -C "email_address@domane.name" ` (указав свой email).
 
 2. Далее необходимо на удаленный сервер (на тот, на который предполагается деплоить) добавить публичный ключ из этой пары.  
 Для этого с машины, на которой создана пара ключей необходимо выполнить команду:  
-`ssh-copy-id -i ~/.ssh/id_ed25519.pub nhlstat@ovz1.sergey-makhrov.m2dop.vps.myjino.ru -p 49282`
+`ssh-copy-id -i ~/.ssh/id_ed25519.pub remote_user@remote_host -p remote_ssh_port`
 
 
 
